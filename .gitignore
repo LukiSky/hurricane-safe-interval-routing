@@ -1,0 +1,9 @@
+# data is downloaded, not stored (see README, "Data")
+Datasets/
+# local environment and caches
+.venv/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+# an executed copy written by `jupyter execute`
+notebooks/Proposed_AStar_run.ipynb

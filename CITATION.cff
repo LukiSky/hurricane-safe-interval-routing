@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+type: software
+title: "Safe re-routing of cargo ships around hurricanes: notebook, planner and audit"
+abstract: >-
+  A time-dependent A* over exact safe intervals that re-routes a cargo ship around a
+  hurricane and keeps it below a hard wave-height limit at every moment of the voyage,
+  with a standard A* and a delayed-departure baseline, an exact audit, and the notebook
+  that reproduces every figure and table of the accompanying paper.
+authors:
+  - family-names: Iswara
+    given-names: Lukita
+    affiliation: "University of Technology Sydney"
+version: "1.0.0"
+license: MIT
+keywords:
+  - ship weather routing
+  - hurricane avoidance
+  - safe interval path planning
+  - time-dependent shortest paths
+  - A* search
